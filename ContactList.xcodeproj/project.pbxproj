@@ -11,9 +11,9 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		089F7F702E7FDB8F00A88F99 /* ContantList */ = {
+		089F7F702E7FDB8F00A88F99 /* ContactList */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = ContantList;
+			path = ContactList;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -32,7 +32,7 @@
 		089F7F652E7FDB8F00A88F99 = {
 			isa = PBXGroup;
 			children = (
-				089F7F702E7FDB8F00A88F99 /* ContantList */,
+				089F7F702E7FDB8F00A88F99 /* ContactList */,
 				089F7F6F2E7FDB8F00A88F99 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -61,7 +61,7 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				089F7F702E7FDB8F00A88F99 /* ContantList */,
+				089F7F702E7FDB8F00A88F99 /* ContactList */,
 			);
 			name = ContantList;
 			packageProductDependencies = (
@@ -85,7 +85,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 089F7F692E7FDB8F00A88F99 /* Build configuration list for PBXProject "ContantList" */;
+			buildConfigurationList = 089F7F692E7FDB8F00A88F99 /* Build configuration list for PBXProject "ContactList" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -313,7 +313,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		089F7F692E7FDB8F00A88F99 /* Build configuration list for PBXProject "ContantList" */ = {
+		089F7F692E7FDB8F00A88F99 /* Build configuration list for PBXProject "ContactList" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				089F7F772E7FDB9200A88F99 /* Debug */,
